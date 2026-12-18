@@ -1,50 +1,160 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TradeGrade — Account and data deletion (draft)</title><style>*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:#203348;background:#edf3f8;line-height:1.65}.bar{padding:20px 32px;background:#071b2d;color:white;font-size:20px;font-weight:700}.bar span{color:#36bcff}.draft{background:#fff1c9;color:#5e4000;padding:12px 32px;font-size:14px}main{max-width:1000px;margin:28px auto 60px;background:white;padding:36px 48px;border:1px solid #dce6ee;border-radius:16px}h1{font-size:32px;line-height:1.2;color:#092743}h2{margin-top:34px;font-size:21px;color:#064b7c}a{color:#006bb4}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:12px;text-align:left;border:1px solid #dce6ee;vertical-align:top}th{background:#eef6fc}nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}footer{border-top:1px solid #dce6ee;margin-top:32px;padding-top:16px;font-size:13px;color:#576e83}@media(max-width:680px){main{margin:16px;padding:24px}h1{font-size:28px}table{display:block;overflow-x:auto}}</style><header class="bar">Trade<span>Grade</span></header><div class="draft">PRIVATE REVIEW DRAFT · Not published or effective. Complete the review notes before using as a public legal page.</div><main><nav><a href="privacy-policy-draft.html">Privacy</a><a href="terms-of-use-draft.html">Terms</a><a href="account-deletion-draft.html">Deletion</a><a href="review-notes.html">Review notes</a></nav><h1>Delete your TradeGrade account and data</h1>
-
-<p>App: TradeGrade<br />
-Operator: SenoTech LLC, United Arab Emirates<br />
-Privacy contact: support@senotechapps.com<br />
-<h2>Request deletion</h2>
-<ol>
-<li>Open TradeGrade app the verified account-deletion entry
-   in TradeGrade settings. </li>
-<li>Verify the TradeGrade identity whose data you want removed. If you cannot
-   sign in, contact support@senotechapps.com for an alternative ownership check.</li>
-<li>Read the data-removal summary and confirm your request. We will provide a
-   request reference and status through [VERIFIED DELIVERY CHANNEL].</li>
-</ol>
-<p>Do not include your main trading password, investor password, API key or payment
-card details. An email address or broker account number alone is not sufficient
-authorization to erase an account.</p>
-<h2>What the completed deletion process removes</h2>
-<p>The process must remove the TradeGrade sign-in account and its associated
-server-side profile, alert/reminder settings, monitoring records, notification
-registrations, private backup and other account data, subject only to the
-specific retention exceptions described below. It must request removal of the
-TradeGrade-managed broker feed and associated credentials from its connection
-provider and handle applicable RevenueCat customer records.</p>
-<p>TradeGrade does not close your actual MT4/MT5 brokerage account and does not
-delete the broker's own trading records. It does not place, change or close any
-trade as part of deletion. Provider removal must be confirmed before the
-connection's recovery information is discarded; a delayed provider response is
-shown as pending, not as completed deletion.</p>
-<p>Account-owned local records must be cleared by the app on devices that receive
-the completed deletion state. A remote request cannot immediately erase an
-offline phone or copies you previously exported. Clear TradeGrade's local
-storage on those devices if needed, and manage exported/shared copies at their
-destinations. [VERIFY THE ACTUAL DEVICE-CLEANUP BEHAVIOR BEFORE PUBLICATION.]</p>
-<h2>Before deleting</h2>
+<!doctype html>
+<html lang="en" id="top">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Request deletion of your TradeGrade account and associated data without installing the app or paying for a subscription.">
+<title>TradeGrade — Account and data deletion | SenoTech LLC</title>
+<style>
+:root {
+  color-scheme:light dark;
+  --bg:#f5f8fc;--surface:white;--ink:#13263f;--muted:#475e78;--rule:#d6e1ed;
+  --link:#0759ad;--active:#e5f1ff;--accent:#096d62;--tint:#e7faf5;--focus:#b05b00;
+}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#07131e;--surface:#0e2030;--ink:#f1f7fe;--muted:#afc5db;--rule:#29435d;
+    --link:#83c6ff;--active:#123959;--accent:#68e2cc;--tint:#103532;--focus:#ffb755}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.59 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-wrap:anywhere}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+.shell{width:min(calc(100% - 2rem),65rem);margin-inline:auto}
+.skip{position:absolute;left:1rem;top:-15rem;padding:.6rem;background:var(--surface)}
+.skip:focus{top:1rem}
+header{background:var(--surface);border-bottom:1px solid var(--rule)}
+.top,.brand,nav,.foot{display:flex;align-items:center;flex-wrap:wrap}
+.top,.foot{justify-content:space-between;gap:.5rem;padding-block:.86rem}
+.brand{font-size:1.28rem;line-height:1.3;font-weight:760;letter-spacing:-.045em}
+.brand b{font-weight:inherit;color:var(--link)}
+.mark{background:#0759ad;color:#fff;display:block;width:2rem;height:2rem;border-radius:.55rem;padding:.25rem;margin-right:.55rem}
+nav{gap:.25rem}
+nav a{display:flex;align-items:center;justify-content:center;min-height:2.75rem;padding:.47rem .93rem;font-size:.91rem;font-weight:620;border-radius:.6rem;color:var(--muted);text-decoration:none}
+nav a[aria-current],nav a:hover{background:var(--active);color:var(--link)}
+main{padding-block:clamp(1.65rem,4vw,3rem)}
+.eyebrow{font-weight:700;font-size:.82rem;color:var(--accent);letter-spacing:.06em;text-transform:uppercase}
+h1,h2,h3,p,ul,ol{margin:0}
+h1,h2,h3{line-height:1.18;text-wrap:balance}
+h1{font-size:clamp(2rem,5vw,3.1rem);letter-spacing:-.045em;margin:.45rem 0 .78rem}
+h2{font-size:1.35rem;letter-spacing:-.025em;margin-bottom:.8rem}
+h3{font-size:1.04rem;line-height:1.35;margin:1.1rem 0 .3rem}
+.lead{font-size:clamp(1rem,2vw,1.12rem);color:var(--muted);max-width:67ch}
+.byline{font-size:.92rem;color:var(--muted);margin-top:.92rem}
+.layout{display:grid;grid-template-columns:13rem minmax(0,1fr);gap:1.7rem;align-items:start;margin-top:1.65rem}
+aside{position:sticky;top:1.5rem}
+aside h2{font-size:.9rem;margin:.6rem 0}
+aside a{display:block;text-decoration:none;font-size:.9rem;line-height:1.32;font-weight:510;color:var(--muted);padding:.67rem .7rem;border-left:2px solid var(--rule)}
+aside a:hover{border-color:var(--link);color:var(--link)}
+article{padding:0 clamp(1.1rem,3.3vw,2.1rem);background:var(--surface);border:1px solid var(--rule);border-radius:1.15rem}
+section{padding-block:clamp(1.25rem,3vw,1.75rem);scroll-margin-top:1rem}
+section+section{border-top:1px solid var(--rule)}
+section p+p,section p+ul,section p+ol,section ul+p,section ol+p{margin-top:.8rem}
+ol,ul{padding-inline-start:1.32rem}
+li+li{margin-top:.55rem}
+li::marker{font-weight:700;color:var(--accent)}
+.action{display:inline-flex;align-items:center;min-height:3rem;background:#0759ad;border:2px solid #0759ad;color:white;text-decoration:none;border-radius:.7rem;padding:.63rem 1rem;font-weight:680;margin:.2rem 0}
+.action:hover{background:#03447f;text-decoration:underline}
+.notice{background:var(--tint);border-left:3px solid var(--accent);padding:.85rem 1rem;border-radius:.2rem .65rem .65rem .2rem;margin-top:1rem}
+.notice strong{color:var(--accent)}
+footer{border-top:1px solid var(--rule);font-size:.9rem;color:var(--muted)}
+.foot{padding-block:1.2rem;gap:.65rem 1.5rem}
+@media(max-width:48rem){
+  .layout{display:block;margin-top:1.1rem}
+  aside{position:static;display:none}
+  .top{flex-direction:column;align-items:flex-start;gap:.8rem;padding-bottom:.55rem}
+  nav{width:100%}
+  nav a{padding:.38rem;font-size:.88rem;flex:1 1 auto}
+  .brand{font-size:1.18rem}
+  .shell{width:calc(100% - 1.55rem)}
+  h1{font-size:clamp(1.95rem,6.8vw,2.5rem)}
+  .action{display:flex;justify-content:center;text-align:center}
+}
+@media print{
+  :root{color-scheme:light;--surface:white;--ink:black;--muted:black;--link:black;--accent:black;--bg:white;--tint:white}
+  .layout{display:block}
+  .shell{width:auto}
+  nav,aside,.skip,.back{display:none}
+  h2,h3{break-after:avoid}
+  article{padding:0;border:0}
+  .action{color:black;background:white;border:0;margin:0;padding:0}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="shell top">
+    <div class="brand"><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12v8M12 4v11M19 2v10"/><path stroke-width="4" d="M5 14v3M12 7v5M19 5v4"/></svg>Trade<b>Grade</b></div>
+    <nav aria-label="Legal pages"><a href="privacy-policy-draft.html">Privacy</a><a href="terms-of-use-draft.html">Terms</a><a href="account-deletion-draft.html" aria-current="page">Delete account</a></nav>
+  </div>
+</header>
+<main class="shell" id="main">
+  <div class="eyebrow">Account controls</div>
+  <h1>Delete your TradeGrade account and data</h1>
+  <p class="lead">Request permanent deletion without an app install or subscription.</p>
+  <p class="byline">SenoTech LLC · United Arab Emirates · Updated <time datetime="2026-12-18">18 December 2026</time></p>
+  <div class="layout">
+    <aside aria-label="On this page">
+      <h2>On this page</h2>
+      <a href="#email">Request deletion by email</a>
+      <a href="#before">Before you confirm</a>
+      <a href="#app">Request deletion in the app</a>
+      <a href="#scope">What deletion covers</a>
+      <a href="#status">Timing and status</a>
+    </aside>
+    <article aria-label="Account and data deletion">
+<section id="email">
+<h2>Request deletion by email</h2>
+<p><a class="action" href="mailto:support@senotechapps.com?subject=Delete%20my%20TradeGrade%20account&amp;body=Please%20delete%20my%20TradeGrade%20account%20and%20the%20data%20associated%20with%20it.%20Please%20let%20me%20know%20how%20to%20verify%20ownership.">Email a deletion request</a></p>
+<p>Send a request from the email address you use to sign in to TradeGrade, if you still have access to it. We’ll verify ownership before removing data.</p>
+<p>If you used an access code or made a purchase without signing in, mention that you used TradeGrade as a guest. Ask how to verify ownership and request deletion of installation-related records. Do not send your device credential.</p>
+<p>If the button does not open your email app, write to <a href="mailto:support@senotechapps.com">support@senotechapps.com</a> with the subject <strong>Delete my TradeGrade account</strong>. Ask us to delete your account and associated data. If you cannot access the original email address, tell us you need another way to verify ownership.</p>
+<div class="notice"><strong>Protect your credentials.</strong> Never send a password, investor password, verification code, API key, brokerage account number or payment card details. Opening the email does not send it. Review the message and select Send.</div>
+</section>
+<section id="before">
+<h2>Before you confirm</h2>
 <ul>
-<li>Export or download records you want to keep. Once removed, they cannot be
-  recovered through TradeGrade unless you retained your own copy.</li>
-<li>Cancel an unwanted store subscription separately in Google Play or the
-  relevant app store. Account deletion alone does not stop store renewal.</li>
-<li>If you only want to stop future broker imports, disconnect the feed instead.
-  This is different from deleting the entire TradeGrade account and its data.</li>
+<li>Export or download any records you need to keep. Data removed from TradeGrade cannot be restored by our team.</li>
+<li>If you want to stop a subscription renewal, open <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>, choose TradeGrade and cancel separately. Account deletion alone does not cancel billing. You can request deletion without canceling first.</li>
+<li>If you only want to stop broker imports, disconnect your broker feed instead. This keeps your TradeGrade account.</li>
 </ul>
-<h2>Timing and retained information</h2>
-<p> If a narrow category must be retained for security, fraud
-prevention or a legal obligation, specify the category, purpose and retention
-period here. Do not retain the full journal merely as a generic deletion receipt.</p>
-<p>For questions about a request, contact support@senotechapps.com and include its reference
-if available. The final public page must work without requiring installation of
-the app and must provide a real way to submit the request.</p><footer>Prepared for SenoTech LLC · United Arab Emirates · support@senotechapps.com<br>Review package updated 10 December 2026. No street address is included.</footer></main></html>
+</section>
+<section id="app">
+<h2>Request deletion in the app</h2>
+<p>To request deletion from the app, follow these steps. You can also use the <a href="#email">email request</a> above. If you are signed out on the subscription screen, open <strong>Purchase support</strong> to reach this page or sign in to your existing account.</p>
+<ol>
+<li>Open <strong>Settings → Profile → Delete TradeGrade account</strong>. If the subscription screen is blocking access, open <strong>Purchase support</strong> to find the deletion link or use the email option above.</li>
+<li>Check the account shown. Select <strong>Verify identity</strong> and choose that same Google account.</li>
+<li>Review what will be removed and select <strong>Send request</strong>. Save the reference when <strong>Request received</strong> appears.</li>
+</ol>
+<p>A receipt confirms that the request is pending. Your account has not yet been erased.</p>
+</section>
+<section id="scope">
+<h2>What deletion covers</h2>
+<p>Once we verify your request, our team processes removal of your TradeGrade sign-in profile and the following service records.</p>
+<ul>
+<li>Connected broker feeds, imported records held by TradeGrade, rule settings and monitoring history.</li>
+<li>Alerts, economic reminders, delivery records and registered notification tokens.</li>
+<li>Server-held analysis records, feedback tied to the account and any selected-data cloud backup.</li>
+<li>Customer, installation-link and subscription records associated with TradeGrade, subject to the retention exceptions below. We also request removal from relevant service providers.</li>
+</ul>
+<p>We request removal of the TradeGrade-managed broker feed and associated credentials from its connection provider. We keep the recovery information needed to confirm removal until the provider responds.</p>
+<h3>What stays outside TradeGrade</h3>
+<p>Your Google account, broker account, trades and the independent records held by your broker or Google Play are separate. We cannot close a position or erase a broker’s records.</p>
+<p>Remote deletion cannot guarantee erasure of files already stored on your devices or copies you shared. To remove local copies, clear TradeGrade’s app storage on each device after saving what you need. Delete exported files separately wherever you saved them.</p>
+</section>
+<section id="status">
+<h2>Timing and status</h2>
+<p>Processing time depends on identity verification and responses from connection providers. If a provider has not yet confirmed removal, the request remains pending. We may retain the minimum information needed to complete a request, resolve a dispute, prevent fraud or meet a legal recordkeeping obligation. We keep such information only while that reason applies.</p>
+<p>For an in-app request, reopen the deletion screen and select <strong>Refresh</strong>. If you see <strong>Needs attention</strong>, contact support. For an email request, a status update or questions about retained records, write to <a href="mailto:support@senotechapps.com">support@senotechapps.com</a>. Include your request reference if you have one.</p>
+<p>See the <a href="privacy-policy-draft.html#retention">Privacy Policy</a> for storage details and the <a href="terms-of-use-draft.html#subscriptions">Terms of Use</a> for subscription information.</p>
+</section>
+    </article>
+  </div>
+</main>
+<footer><div class="shell foot"><span>SenoTech LLC · United Arab Emirates</span><a href="mailto:support@senotechapps.com">support@senotechapps.com</a><a class="back" href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>

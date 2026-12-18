@@ -1,130 +1,181 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TradeGrade — Privacy Policy (draft)</title><style>*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:#203348;background:#edf3f8;line-height:1.65}.bar{padding:20px 32px;background:#071b2d;color:white;font-size:20px;font-weight:700}.bar span{color:#36bcff}.draft{background:#fff1c9;color:#5e4000;padding:12px 32px;font-size:14px}main{max-width:1000px;margin:28px auto 60px;background:white;padding:36px 48px;border:1px solid #dce6ee;border-radius:16px}h1{font-size:32px;line-height:1.2;color:#092743}h2{margin-top:34px;font-size:21px;color:#064b7c}a{color:#006bb4}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:12px;text-align:left;border:1px solid #dce6ee;vertical-align:top}th{background:#eef6fc}nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}footer{border-top:1px solid #dce6ee;margin-top:32px;padding-top:16px;font-size:13px;color:#576e83}@media(max-width:680px){main{margin:16px;padding:24px}h1{font-size:28px}table{display:block;overflow-x:auto}}</style><header class="bar">Trade<span>Grade</span></header><div class="draft">PRIVATE REVIEW DRAFT · Not published or effective. Complete the review notes before using as a public legal page.</div><main><nav><a href="privacy-policy-draft.html">Privacy</a><a href="terms-of-use-draft.html">Terms</a><a href="account-deletion-draft.html">Deletion</a><a href="review-notes.html">Review notes</a></nav><h1>TradeGrade Privacy Policy</h1>
-
-<p>Effective date: [12/12/2026]<br />
-Operator: SenoTech LLC, United Arab Emirates<br />
-Privacy and support contact: support@senotechapps.com<br />
-<p>TradeGrade provides chart education and analysis, broker-sourced journaling,
-discipline monitoring, analytics, calculators and market-event reminders. This
-policy explains how information is handled when you use those features.</p>
-<h2>Information we process and why</h2>
-<table>
-<thead>
-<tr>
-<th>Information</th>
-<th>Purpose and handling</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Sign-in identifier and available profile information, such as name, email and profile picture</td>
-<td>Firebase Authentication identifies your account and separates your records from other users. Google sign-in is used in the Android app.</td>
-</tr>
-<tr>
-<td>App/device verification, app version, network and request information</td>
-<td>Firebase App Check, our servers and infrastructure providers validate requests, prevent misuse and diagnose service failures.</td>
-</tr>
-<tr>
-<td>Broker server, account identifier, connection status and investor credentials</td>
-<td>With your request, MetaApi connects MT4 and TickerAll connects MT5. The investor password is used for connection; it is not saved as a reusable password in the app. The connection provider may retain credentials to maintain the feed. Shared provider API keys remain on our servers.</td>
-</tr>
-<tr>
-<td>Broker activity, including positions, executions, prices, volume, profit/loss, available charges and account metrics</td>
-<td>Import your trading activity and calculate Journal, Discipline and Analytics. Our servers also process the observations needed for background monitoring, connection recovery and accurate imports. Missing broker evidence is not invented.</td>
-</tr>
-<tr>
-<td>Rule settings, alert criteria, event reminders and delivery records</td>
-<td>Detect configured events while the app is closed, avoid duplicate alerts, apply delivery preferences and show notification history.</td>
-</tr>
-<tr>
-<td>Notification registration tokens</td>
-<td>Firebase Cloud Messaging routes notifications to your registered device. Notification content may be visible on its lock screen, according to your device settings.</td>
-</tr>
-<tr>
-<td>Selected instrument, timeframes, analysis methods, language and market candles</td>
-<td>After the analysis consent, these are processed through our servers and OpenAI to generate the requested analysis. We do not send your broker password, private Journal or camera photo as part of this chart-analysis request.</td>
-</tr>
-<tr>
-<td>Saved reports, notes, pasted signals, learning progress and preferences</td>
-<td>These are stored privately on the device for the corresponding account where supported. Selected records can leave the device when you explicitly export, share or back them up.</td>
-</tr>
-<tr>
-<td>Optional backup contents</td>
-<td>After your confirmation, the selected records are uploaded as one private archive associated with your account. A confirmed new backup replaces the previous archive. Credentials and unfinished analysis jobs are excluded. You can download or delete the archive; automatic in-app restoration is not currently provided.</td>
-</tr>
-<tr>
-<td>Store purchase and subscription information</td>
-<td>When subscriptions are enabled, the store, RevenueCat and our server process product, transaction, renewal and entitlement information to verify access and restore purchases. We do not receive your full payment-card details from the store.</td>
-</tr>
-<tr>
-<td>Information you choose to send to support@senotechapps.com</td>
-<td>Used to respond to your request. Avoid including passwords, API keys, payment details or unnecessary trading information. [VERIFY MAILBOX DELIVERY AND THE IN-APP SUPPORT CHANNEL BEFORE PUBLICATION.]</td>
-</tr>
-</tbody>
-</table>
-<p>Camera permission is optional and used only for capturing an in-app preview.
-The current analysis flow obtains market candles from an API; the photo remains
-on the device and is not uploaded for AI analysis. The app does not provide a
-gallery-import flow for this feature. You can revoke camera and notification
-permissions in device settings.</p>
-<h2>Service providers</h2>
-<p>Google/Firebase provides identity, app verification, Android push delivery and
-parts of our backend and private backup storage. Cloudflare handles parts of the
-authenticated backend and background monitoring. MetaApi and TickerAll provide
-the broker connections described above. Twelve Data supplies market candles;
-Forex Factory supplies the configured economic-event schedule. OpenAI processes
-the selected candle-analysis request. RevenueCat and the applicable app store
-process subscription verification when purchases are enabled.</p>
-<p>We send service providers the information needed for the relevant feature. For
-example, an economic-calendar request does not require your broker password.
-Providers may process connection, security and operational information under
-their terms and privacy policies. [CONFIRM THE FINAL PROVIDER AGREEMENTS,
-PROCESSING LOCATIONS, SUBPROCESSORS AND APPLICABLE TRANSFER SAFEGUARDS.]</p>
-<h2>Device storage, backups and retention</h2>
-<p>Your saved analysis library and broker-derived private records are not an
-automatically synchronized cloud journal. Signing in on a second phone does not
-by itself restore the first phone's private files. Export the records you need
-before removing the app or clearing its storage. Copies you export or share are
-controlled by you and the destination you choose.</p>
-<p>Temporary server delivery copies of analysis results become unavailable after
-24 hours if not downloaded, or are scheduled for removal after the device
-acknowledges successful receipt. Physical cleanup can take additional time.
-Operational job, security, consent, reconciliation and delivery records have
-separate purposes and retention; this is not a promise that every provider or
-server copy disappears at exactly 24 hours.</p>
-<p>The optional backup stays until you replace or delete it, or its removal is
-completed through account deletion. Background alerts and broker feeds need
-server-side settings and observations even when the app is closed. We keep those
-only for the documented operational purposes and applicable retention periods.</p>
-<p>[BEFORE PUBLICATION: INSERT VERIFIED RETENTION PERIODS/CRITERIA FOR SECURITY LOGS,
-RULE EVIDENCE, CONNECTION RECOVERY, DELETION RECEIPTS, SUPPORT AND TRANSACTIONS;
-IDENTIFY ANY LEGALLY REQUIRED EXCEPTIONS AND THEIR DURATION.]</p>
-<h2>Your choices and requests</h2>
-<p>You can manage rule and alert delivery, disconnect a broker feed, and use the
-available export and backup controls. Disconnecting a feed stops its future
-sync after provider removal is confirmed; it does not close your actual broker
-account or cancel a store subscription. Turning off phone notifications alone
-does not remove saved rules or stop all server-side monitoring.</p>
-<p>To request access, correction or deletion, contact support@senotechapps.com 
-We may verify account ownership before disclosing or removing information. Never
-send your investor password or main trading password with a privacy request.
-Depending on your location, additional privacy rights may apply, including a
-right to complain to your local data-protection authority. </p>
-<h2>Security</h2>
-<p>We use authenticated access, account isolation, app verification and encrypted
-network connections. Provider secrets are kept server-side. These measures do
-not guarantee that every device, network or service is free from risk. Protect
-your phone and sign-in account, and use only the separate investor/read-only
-password for a broker connection.</p>
-<h2>Eligibility and changes</h2>
-<p>TradeGrade is intended for people aged <strong>16 and over</strong> and is not offered to
-children under 16. If you are 16 or 17, you must have a parent or legal guardian's
-permission where required by applicable law. This minimum age does not make you
-eligible to open or connect a brokerage account: you must separately meet the
-broker's requirements and the law where you live. Do not connect another person's
-account without lawful authority. If you believe we have received personal data
-from someone under 16, contact support@senotechapps.com so we can investigate and
-take appropriate action.</p>
-<p>TradeGrade is not an order-execution service and cannot enforce
-trading restrictions within MetaTrader. We may update this policy when the
-service or its data practices change; the published page will show the new
-effective date and we will provide any notice or consent required for the change.</p><footer>Prepared for SenoTech LLC · United Arab Emirates · support@senotechapps.com<br>Review package updated 10 December 2026. No street address is included.</footer></main></html>
+<!doctype html>
+<html lang="en" id="top">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="This policy explains what SenoTech LLC collects when you use TradeGrade, why we use it, and how you can manage or delete your information.">
+<title>TradeGrade — Privacy Policy | SenoTech LLC</title>
+<style>
+:root {
+  color-scheme:light dark;
+  --bg:#f5f8fc;--surface:white;--ink:#13263f;--muted:#475e78;--rule:#d6e1ed;
+  --link:#0759ad;--active:#e5f1ff;--accent:#096d62;--tint:#e7faf5;--focus:#b05b00;
+}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#07131e;--surface:#0e2030;--ink:#f1f7fe;--muted:#afc5db;--rule:#29435d;
+    --link:#83c6ff;--active:#123959;--accent:#68e2cc;--tint:#103532;--focus:#ffb755}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.59 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-wrap:anywhere}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+.shell{width:min(calc(100% - 2rem),65rem);margin-inline:auto}
+.skip{position:absolute;left:1rem;top:-15rem;padding:.6rem;background:var(--surface)}
+.skip:focus{top:1rem}
+header{background:var(--surface);border-bottom:1px solid var(--rule)}
+.top,.brand,nav,.foot{display:flex;align-items:center;flex-wrap:wrap}
+.top,.foot{justify-content:space-between;gap:.5rem;padding-block:.86rem}
+.brand{font-size:1.28rem;line-height:1.3;font-weight:760;letter-spacing:-.045em}
+.brand b{font-weight:inherit;color:var(--link)}
+.mark{background:#0759ad;color:#fff;display:block;width:2rem;height:2rem;border-radius:.55rem;padding:.25rem;margin-right:.55rem}
+nav{gap:.25rem}
+nav a{display:flex;align-items:center;justify-content:center;min-height:2.75rem;padding:.47rem .93rem;font-size:.91rem;font-weight:620;border-radius:.6rem;color:var(--muted);text-decoration:none}
+nav a[aria-current],nav a:hover{background:var(--active);color:var(--link)}
+main{padding-block:clamp(1.65rem,4vw,3rem)}
+.eyebrow{font-weight:700;font-size:.82rem;color:var(--accent);letter-spacing:.06em;text-transform:uppercase}
+h1,h2,h3,p,ul,ol{margin:0}
+h1,h2,h3{line-height:1.18;text-wrap:balance}
+h1{font-size:clamp(2rem,5vw,3.1rem);letter-spacing:-.045em;margin:.45rem 0 .78rem}
+h2{font-size:1.35rem;letter-spacing:-.025em;margin-bottom:.8rem}
+h3{font-size:1.04rem;line-height:1.35;margin:1.1rem 0 .3rem}
+.lead{font-size:clamp(1rem,2vw,1.12rem);color:var(--muted);max-width:67ch}
+.byline{font-size:.92rem;color:var(--muted);margin-top:.92rem}
+.layout{display:grid;grid-template-columns:13rem minmax(0,1fr);gap:1.7rem;align-items:start;margin-top:1.65rem}
+aside{position:sticky;top:1.5rem}
+aside h2{font-size:.9rem;margin:.6rem 0}
+aside a{display:block;text-decoration:none;font-size:.9rem;line-height:1.32;font-weight:510;color:var(--muted);padding:.67rem .7rem;border-left:2px solid var(--rule)}
+aside a:hover{border-color:var(--link);color:var(--link)}
+article{padding:0 clamp(1.1rem,3.3vw,2.1rem);background:var(--surface);border:1px solid var(--rule);border-radius:1.15rem}
+section{padding-block:clamp(1.25rem,3vw,1.75rem);scroll-margin-top:1rem}
+section+section{border-top:1px solid var(--rule)}
+section p+p,section p+ul,section p+ol,section ul+p,section ol+p{margin-top:.8rem}
+ol,ul{padding-inline-start:1.32rem}
+li+li{margin-top:.55rem}
+li::marker{font-weight:700;color:var(--accent)}
+.action{display:inline-flex;align-items:center;min-height:3rem;background:#0759ad;border:2px solid #0759ad;color:white;text-decoration:none;border-radius:.7rem;padding:.63rem 1rem;font-weight:680;margin:.2rem 0}
+.action:hover{background:#03447f;text-decoration:underline}
+.notice{background:var(--tint);border-left:3px solid var(--accent);padding:.85rem 1rem;border-radius:.2rem .65rem .65rem .2rem;margin-top:1rem}
+.notice strong{color:var(--accent)}
+footer{border-top:1px solid var(--rule);font-size:.9rem;color:var(--muted)}
+.foot{padding-block:1.2rem;gap:.65rem 1.5rem}
+@media(max-width:48rem){
+  .layout{display:block;margin-top:1.1rem}
+  aside{position:static;display:none}
+  .top{flex-direction:column;align-items:flex-start;gap:.8rem;padding-bottom:.55rem}
+  nav{width:100%}
+  nav a{padding:.38rem;font-size:.88rem;flex:1 1 auto}
+  .brand{font-size:1.18rem}
+  .shell{width:calc(100% - 1.55rem)}
+  h1{font-size:clamp(1.95rem,6.8vw,2.5rem)}
+  .action{display:flex;justify-content:center;text-align:center}
+}
+@media print{
+  :root{color-scheme:light;--surface:white;--ink:black;--muted:black;--link:black;--accent:black;--bg:white;--tint:white}
+  .layout{display:block}
+  .shell{width:auto}
+  nav,aside,.skip,.back{display:none}
+  h2,h3{break-after:avoid}
+  article{padding:0;border:0}
+  .action{color:black;background:white;border:0;margin:0;padding:0}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="shell top">
+    <div class="brand"><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12v8M12 4v11M19 2v10"/><path stroke-width="4" d="M5 14v3M12 7v5M19 5v4"/></svg>Trade<b>Grade</b></div>
+    <nav aria-label="Legal pages"><a href="privacy-policy-draft.html" aria-current="page">Privacy</a><a href="terms-of-use-draft.html">Terms</a><a href="account-deletion-draft.html">Delete account</a></nav>
+  </div>
+</header>
+<main class="shell" id="main">
+  <div class="eyebrow">Privacy &amp; data</div>
+  <h1>TradeGrade Privacy Policy</h1>
+  <p class="lead">This policy explains what SenoTech LLC collects when you use TradeGrade, why we use it, and how you can manage or delete your information.</p>
+  <p class="byline">SenoTech LLC · United Arab Emirates · Effective <time datetime="2026-12-18">18 December 2026</time></p>
+  <div class="layout">
+    <aside aria-label="On this page">
+      <h2>On this page</h2>
+      <a href="#account">Your account and device</a>
+      <a href="#charts">Chart analysis and AI</a>
+      <a href="#broker">Broker connections and alerts</a>
+      <a href="#storage">Device storage and backups</a>
+      <a href="#billing">Purchases and support</a>
+      <a href="#providers">Service providers and security</a>
+      <a href="#retention">How long we keep information</a>
+      <a href="#choices">Your choices and rights</a>
+      <a href="#age">Age and policy updates</a>
+    </aside>
+    <article aria-label="Privacy Policy">
+<section id="account">
+<h2>Your account and device</h2>
+<p>SenoTech LLC is responsible for how TradeGrade uses your personal information. You can contact us at <a href="mailto:support@senotechapps.com">support@senotechapps.com</a>.</p>
+<p>Where available, you can start a subscription or apply an access code without signing in to TradeGrade. On Android, Google sign-in is required for account features such as AI analysis, alerts and broker sync. We use Firebase Authentication to identify your account and separate your data from other users’ records. We receive your account identifier and the profile details Google makes available, such as your email address and display name.</p>
+<p>Firebase App Check and our servers check the app and device when you use online features. We process verification results, app and device identifiers, network information, and request and error details to protect accounts, prevent abuse and investigate service problems.</p>
+<p>The app creates an installation identifier and keeps a private verification credential in protected storage on the device. Our servers verify a device proof to check access before sign-in. If you use an access code, we check it on the server. We keep records of the access decision, attempts and timing for verification and misuse prevention. A code does not create a store purchase.</p>
+</section>
+<section id="charts">
+<h2>Chart analysis and AI</h2>
+<p>When you confirm an analysis request, we process your selected instrument, timeframes, methods, language and relevant market data. Our servers obtain price candles from Twelve Data and send analysis inputs to OpenAI to generate your report.</p>
+<div class="notice"><strong>Camera photos stay on your device.</strong> An optional photo is a temporary preview. TradeGrade does not upload it for analysis. We do not send broker passwords, private journal entries or broker trading history to OpenAI as part of this request.</div>
+<h3>Reporting a problem</h3>
+<p>Use <strong>Report AI content</strong> in a generated report to flag it for review. Your report includes the reason you select and references to your account and analysis. You can add a note and choose whether to include the displayed summary excerpt. When you select <strong>Send report</strong>, our team receives that information for moderation and safety checks. We record the submission time, status and recent submission counts. Do not include passwords, account numbers or other sensitive details.</p>
+</section>
+<section id="broker">
+<h2>Broker connections and alerts</h2>
+<p>Connecting a broker is optional. For new connections, MetaApi provides MT4 access and TickerAll provides MT5 access. Some existing connections may continue to use their original provider. We process the platform, broker server, login, connection status, optional nickname and separate investor password to establish and maintain read-only access. The app does not save a reusable copy of the password. The connection provider may store credentials to keep the feed running.</p>
+<p>We process available positions, trade history, times, prices, volumes, profits, losses, fees and account metrics for Journal, Discipline and Analytics. Our servers also use these records to recover connections, reconcile imports and check enabled rules. TradeGrade cannot place orders or stop you from trading.</p>
+<p>Our servers use your alert criteria, rule settings, economic reminders and delivery preferences to check for events, including while the app is closed. The economic calendar uses Forex Factory’s event schedule. Firebase Cloud Messaging uses a registration token to route notifications to your device. Your lock screen may show notification details.</p>
+<p>You can change rules, alerts and reminders in the app. Turning off phone notifications stops them from appearing on that device but does not turn off server monitoring. Disconnecting a broker stops that feed once the provider confirms removal.</p>
+</section>
+<section id="storage">
+<h2>Device storage and backups</h2>
+<p>TradeGrade saves analyses, imported trades, notes, pasted signals, learning progress and preferences on your device. We also cache the economic calendar so it can open offline. Signing in on another phone does not automatically copy your saved files.</p>
+<p>If you choose to back up selected records, we upload one private archive to Google Cloud storage for your account. A new backup replaces the previous one. Broker passwords and unfinished analysis jobs are excluded. You can download or delete your backup. Automatic in-app restoration is currently unavailable.</p>
+<p>If you export or share records, the destination you choose may keep its own copy. You control files saved outside the app.</p>
+</section>
+<section id="billing">
+<h2>Purchases and support</h2>
+<p>Google Play handles payment. To display eligible plans, process purchases and verify or restore access, we use RevenueCat with an installation identifier or your TradeGrade user ID. Purchase processing includes product, transaction, renewal and entitlement information. When you sign in after a guest purchase, our service may link that installation’s verified subscription to one TradeGrade account. We retain the association while needed to verify ownership and prevent a purchase from being claimed by another account. TradeGrade does not receive your full payment card number from Google Play. See the <a href="terms-of-use-draft.html#subscriptions">subscription terms</a>.</p>
+<p>If you email us, we receive the address you use, your message and any information you attach. We use this to help you and respond to requests. If you request account deletion, we use your account identifier, verification details, confirmation, request date, reference and status to verify ownership and process the request.</p>
+</section>
+<section id="providers">
+<h2>Service providers and security</h2>
+<p>Google Cloud and Firebase provide hosting, storage, authentication, app verification and messaging. Cloudflare supports our online services and background monitoring. Our other providers are described above. We share information with providers as needed for their services and may disclose information when required by law.</p>
+<h3>Why we process your information</h3>
+<p>We use account, transaction and feature information to provide the services you request. Where the law requires a legal basis, we rely on our contract with you for those services, consent where required for optional processing, and legal obligations for required recordkeeping. Where permitted, we rely on our legitimate interests in securing the service, preventing misuse and resolving support requests, subject to your rights. If you choose not to provide information needed for a feature, we may be unable to provide that feature.</p>
+<p>Rule checks and scores help you review your activity. They cannot authorize a trade, block an order or change your brokerage account.</p>
+<p>We operate from the United Arab Emirates. Our Google Cloud production database and storage are in the United States. Providers may process data outside your country. Contact us for information about processing locations and safeguards applicable to your data.</p>
+<p>We use encrypted network connections, authentication, app verification and account-specific access controls. We keep our provider API keys on servers. Protect your device and Google account, and never send us a trading password by email.</p>
+</section>
+<section id="retention">
+<h2>How long we keep information</h2>
+<ul>
+<li><strong>Analysis delivery.</strong> We schedule temporary delivery copies for removal after your device confirms receipt. If a report remains undelivered, the delivery window expires after 24 hours. Cleanup may take longer. This window does not apply to your saved local copy or to separate job and security records.</li>
+<li><strong>AI content reports.</strong> The reporting system marks reports for expiry after 30 days and the associated rate-limit record for expiry one day after the last accepted report. Storage cleanup can occur later.</li>
+<li><strong>Device data and backup.</strong> Saved files stay on your device until removed or replaced. A private backup stays until you replace or delete it, or we remove it during account deletion.</li>
+<li><strong>Connections and monitoring.</strong> We keep settings and records while needed to run the service, reconcile imports and resolve delivery issues. A feed’s recovery information remains available while provider removal is pending. Disconnecting does not erase saved trading history.</li>
+<li><strong>Account, support and security.</strong> We keep account information while your account is active. We use request, consent, job, security and support records while needed to resolve requests, investigate abuse, handle disputes or meet legal obligations. The account deletion process is described below.</li>
+<li><strong>Purchases.</strong> We use transaction and subscription records while needed to verify access and handle refunds, billing disputes and applicable recordkeeping obligations. Google Play and brokers may keep independent records under their own policies.</li>
+</ul>
+</section>
+<section id="choices">
+<h2>Your choices and rights</h2>
+<p>You can manage camera and notification permissions in device settings. You can manage alerts and rules, disconnect a feed, and use available export and backup controls in TradeGrade.</p>
+<p>To request a copy, correction or deletion of your data, or ask about its use, email <a href="mailto:support@senotechapps.com">support@senotechapps.com</a>. We may need to verify your identity. You can also <a href="account-deletion-draft.html">request account and data deletion</a> without reinstalling the app.</p>
+<p>Depending on where you live, you may have additional rights to object to or restrict processing, receive your data in a portable format, withdraw consent where it applies, or complain to a local data protection authority.</p>
+</section>
+<section id="age">
+<h2>Age and policy updates</h2>
+<p>TradeGrade is for people aged 16 and over. If you are 16 or 17, get a parent or guardian’s permission where required. Broker and payment eligibility rules apply separately. If you believe a child under 16 has given us personal information, contact <a href="mailto:support@senotechapps.com">support@senotechapps.com</a>.</p>
+<p>We will update this page when our practices change and provide additional notice or request consent when required. See our <a href="terms-of-use-draft.html">Terms of Use</a> for the conditions of using TradeGrade.</p>
+</section>
+    </article>
+  </div>
+</main>
+<footer><div class="shell foot"><span>SenoTech LLC · United Arab Emirates</span><a href="mailto:support@senotechapps.com">support@senotechapps.com</a><a class="back" href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
